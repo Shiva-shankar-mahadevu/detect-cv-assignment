@@ -1,0 +1,15 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+# Model weights download automatically on first run
+*.pt
+# Inputs that are not ours to redistribute
+videos
+posture/data/clips/
+posture/data/tuning/
+posture/data/posture_input.mp4
+posture/data/concat.txt
+# Scratch
+.work/
+.DS_Store
