@@ -1,0 +1,16 @@
+{
+  "hand_labelled_rows": 228,
+  "scored_person_instances": 215,
+  "accuracy": 0.735,
+  "macro_f1": 0.695,
+  "predicted_unknown_on_scored": 38,
+  "missed_detections": 1,
+  "missed_by_class": {
+    "Lying down": 1
+  },
+  "false_detections": 6,
+  "excluded_transitions": 6,
+  "gt_unknown_excluded": 0,
+  "end_to_end_accuracy_incl_missed": 0.731,
+  "prediction_column": "label"
+}

@@ -1,0 +1,228 @@
+frame,box_no,label
+0,1,Standing
+0,2,Lying down
+0,3,Lying down
+8,1,Lying down
+8,2,Lying down
+8,3,Standing
+16,1,Lying down
+16,2,Standing
+16,3,Lying down
+24,1,Lying down
+24,2,Standing
+24,3,Lying down
+24,4,Lying down
+32,1,Lying down
+32,2,Standing
+32,3,Lying down
+40,1,Lying down
+40,2,Standing
+40,3,Lying down
+48,1,Lying down
+48,2,Standing
+48,3,Lying down
+56,1,Lying down
+56,2,Standing
+56,3,Lying down
+64,1,Lying down
+64,2,Standing
+64,3,Lying down
+72,1,Lying down
+72,2,Standing
+72,3,Lying down
+80,1,Lying down
+80,2,Standing
+80,3,Lying down
+88,1,Lying down
+88,2,Standing
+88,3,Lying down
+96,1,Lying down
+96,2,Standing
+96,3,Lying down
+96,4,Lying down
+104,1,Standing
+104,2,Lying down
+104,3,Lying down
+112,1,Standing
+112,2,Lying down
+112,3,Lying down
+120,1,Standing
+120,2,Lying down
+120,3,Lying down
+128,1,Standing
+128,2,Lying down
+128,3,Lying down
+136,1,Standing
+136,2,Lying down
+136,3,Lying down
+144,1,Lying down
+144,2,Lying down
+144,3,Standing
+152,1,Lying down
+152,2,Standing
+152,3,Lying down
+152,4,Lying down
+160,1,Lying down
+160,2,Standing
+160,3,Lying down
+168,1,Lying down
+168,2,Lying down
+168,3,Standing
+168,4,Standing
+176,1,Lying down
+176,2,Lying down
+176,3,Standing
+184,1,Lying down
+184,2,Lying down
+184,3,Standing
+192,1,Lying down
+192,2,Standing
+192,3,Lying down
+200,1,Lying down
+200,2,Standing
+200,3,Lying down
+208,1,Lying down
+208,2,Standing
+208,3,Lying down
+216,1,Lying down
+216,2,Standing
+216,3,Lying down
+224,1,Lying down
+224,2,Standing
+224,3,Lying down
+232,1,Lying down
+232,2,Standing
+232,3,Lying down
+232,4,Lying down
+240,1,Lying down
+240,2,Standing
+240,3,Lying down
+248,1,Lying down
+248,2,Standing
+248,3,Lying down
+256,1,Lying down
+256,2,Standing
+264,1,Lying down
+264,2,Standing
+264,3,Lying down
+272,1,Lying down
+272,2,Standing
+272,3,Lying down
+280,1,Lying down
+280,2,Standing
+280,3,Lying down
+288,1,Lying down
+288,2,Standing
+288,3,Lying down
+288,4,Lying down
+296,1,Standing
+296,2,Lying down
+296,3,Lying down
+296,4,Lying down
+296,5,Lying down
+304,1,Standing
+304,2,Lying down
+304,3,Lying down
+304,4,Lying down
+312,1,Standing
+312,2,Lying down
+312,3,Lying down
+312,4,Lying down
+320,1,Standing
+320,2,Lying down
+320,3,Lying down
+320,4,Lying down
+328,1,Standing
+328,2,Lying down
+328,3,Lying down
+328,4,Lying down
+336,1,Standing
+336,2,Lying down
+336,3,Lying down
+344,1,Standing
+344,2,Lying down
+344,3,Lying down
+344,4,Lying down
+352,1,Standing
+352,2,Lying down
+360,1,Squatting
+360,2,Squatting
+368,1,Squatting
+368,2,Squatting
+376,1,Squatting
+376,2,Squatting
+384,1,Squatting
+384,2,Squatting
+392,1,Standing
+392,2,Standing
+400,1,Standing
+400,2,Standing
+408,1,Standing
+408,2,Standing
+416,1,Standing
+416,2,Standing
+424,1,Squatting
+424,2,Squatting
+432,1,Squatting
+432,2,Squatting
+440,1,Squatting
+440,2,Squatting
+448,1,Squatting
+448,2,Squatting
+456,1,Standing
+456,2,Standing
+464,1,Standing
+464,2,Standing
+472,1,Standing
+472,2,Standing
+480,1,Standing
+480,2,Standing
+488,1,Standing
+488,2,Standing
+496,1,Squatting
+496,2,Squatting
+504,1,Bending
+512,1,Bending
+520,1,Bending
+528,1,Standing
+536,1,Standing
+544,1,Standing
+552,1,Standing
+560,1,Standing
+568,1,Standing
+576,1,Standing
+584,1,Standing
+592,1,Standing
+600,1,Standing
+608,1,Standing
+616,1,Standing
+624,1,Bending
+632,1,Bending
+640,1,Bending
+648,1,Standing
+656,1,Standing
+664,1,Standing
+672,1,Standing
+680,1,Standing
+688,1,Standing
+696,1,Standing
+704,1,Standing
+712,1,Standing
+720,1,Standing
+728,1,Standing
+736,1,Standing
+744,1,Bending
+752,1,Bending
+760,1,Bending
+768,1,Standing
+776,1,Standing
+784,1,Standing
+792,1,Standing
+800,1,Standing
+808,1,Standing
+816,1,Standing
+824,1,Standing
+832,1,Standing
+840,1,Standing
+848,1,Bending
+856,1,Bending

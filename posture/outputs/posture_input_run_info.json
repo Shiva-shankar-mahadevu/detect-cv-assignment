@@ -1,0 +1,12 @@
+{
+  "video": "data/posture_input.mp4",
+  "frames": 860,
+  "resolution": "1280x720",
+  "fps_in": 23.976023976023978,
+  "processing_fps": 4.15,
+  "hardware": "Intel(R) Core(TM) i7-9750H CPU @ 2.60GHz",
+  "model": "yolo11s-pose.pt",
+  "person_instances": 1797,
+  "unknown_instances": 345,
+  "unknown_rate": 0.192
+}
