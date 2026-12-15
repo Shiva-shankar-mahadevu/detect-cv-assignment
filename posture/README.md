@@ -11,6 +11,9 @@ cd posture
 python3.12 -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
 
+# Download the three free Mixkit clips and join them into data/posture_input.mp4 (needs curl and ffmpeg):
+bash data/get_input.sh
+
 # One command reproduces the output video, predictions CSV and timeline:
 python run_posture.py --video data/posture_input.mp4 \
   --credit "Input: 3 Mixkit clips (48551, 44438, 52094) - Mixkit Stock Video Free License - see data/SOURCES.md"
