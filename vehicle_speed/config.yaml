@@ -1,0 +1,79 @@
+model: yolo11n.pt
+conf_thresh: 0.3
+lost_buffer_sec: 1.5
+smooth_window_sec: 1.0
+dup_pixel_thresh: 0.05
+min_track_duration_sec: 0.4
+max_valid_kmh: 200.0
+videos:
+  video_1:
+    path: ../videos/video_1.mp4
+    src_pts:
+    - - 547
+      - 666
+    - - 1023
+      - 666
+    - - 1690
+      - 1000
+    - - 1000
+      - 1000
+    rect_width_m: 3.65
+    rect_length_m: 36.0
+    speed_zone:
+    - - 0
+      - 600
+    - - 900
+      - 600
+    - - 1800
+      - 1080
+    - - 0
+      - 1080
+  video_2:
+    path: ../videos/video_2.mp4
+    src_pts:
+    - - 749
+      - 546
+    - - 868
+      - 517
+    - - 1398
+      - 826
+    - - 1217
+      - 876
+    rect_width_m: 3.5
+    rect_length_m: 12.0
+    speed_zone:
+    - - 470
+      - 330
+    - - 1920
+      - 330
+    - - 1920
+      - 1080
+    - - 590
+      - 1080
+  video_3:
+    path: ../videos/video_3.mp4
+    src_pts:
+    - - 812
+      - 456
+    - - 917
+      - 456
+    - - 1166
+      - 674
+    - - 980
+      - 675
+    rect_width_m: 3.65
+    rect_length_m: 18.0
+    speed_zone:
+    - - 180
+      - 420
+    - - 1100
+      - 420
+    - - 1280
+      - 560
+    - - 1280
+      - 720
+    - - 0
+      - 720
+    - - 0
+      - 560
+match_thresh: 0.9

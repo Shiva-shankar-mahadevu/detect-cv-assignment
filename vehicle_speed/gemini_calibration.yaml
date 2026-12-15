@@ -1,0 +1,14 @@
+# Independent calibration from Gemini (AI Studio), from the empty-road grid images only.
+# Used by compare_calibration.py as a cross-check. Not used by run_speed.py.
+video_1:
+  src_pts: [[464, 615], [905, 589], [1317, 773], [773, 811]]
+  rect_width_m: 3.5
+  rect_length_m: 48.0
+video_2:
+  src_pts: [[660, 405], [826, 355], [1362, 565], [1068, 628]]
+  rect_width_m: 3.5
+  rect_length_m: 13.5
+video_3:
+  src_pts: [[767, 383], [837, 383], [1179, 677], [981, 677]]
+  rect_width_m: 3.65
+  rect_length_m: 36.0

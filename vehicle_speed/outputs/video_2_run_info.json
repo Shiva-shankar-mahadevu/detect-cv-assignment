@@ -1,0 +1,12 @@
+{
+  "video": "video_2",
+  "frames_read": 296,
+  "nominal_fps": 10.0,
+  "frozen_frames": 4,
+  "missing_frames": 0,
+  "max_gap_sec": 0.1,
+  "track_ids_created": 93,
+  "vehicles_with_speed": 37,
+  "processing_fps": 8.28,
+  "hardware": "Intel(R) Core(TM) i7-9750H CPU @ 2.60GHz"
+}
